@@ -1,0 +1,138 @@
+{
+  "projectType": "saas",
+  "projectName": "Code Canvas Complete",
+  "projectDescription": "A browser-based coding workspace with an integrated AI assistant, multi-file editing, WebContainer-powered terminal, workflow automation, and BYOK model routing backed by Supabase.",
+  "theme": "palm",
+  "primaryColor": "#4595db",
+  "lightColor": "#5ebf9e",
+  "darkColor": "#0494dc",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "local-development"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/editor",
+              "features/ai-assistant",
+              "features/terminal",
+              "features/preview",
+              "features/git"
+            ]
+          },
+          {
+            "group": "AI Tools & Widgets",
+            "pages": [
+              "ai/tool-actions",
+              "ai/interactive-widgets",
+              "ai/byok-providers"
+            ]
+          },
+          {
+            "group": "Specialized Editors",
+            "pages": [
+              "editors/arduino",
+              "editors/scratch",
+              "editors/3d-cad",
+              "editors/audio-video",
+              "editors/office"
+            ]
+          },
+          {
+            "group": "Collaboration & Sharing",
+            "pages": [
+              "collaboration/projects",
+              "collaboration/publishing",
+              "collaboration/github"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment",
+              "configuration/themes",
+              "configuration/shell-executor"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/vercel",
+              "deployment/replit",
+              "deployment/koyeb",
+              "deployment/lovable",
+              "deployment/supabase-edge-functions"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Edge Functions",
+            "pages": [
+              "api/ai-chat",
+              "api/execute-code",
+              "api/generate-image",
+              "api/generate-music",
+              "api/generate-3d",
+              "api/compile-arduino",
+              "api/validate-api-key",
+              "api/github-proxy"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Browser-based IDE with multi-language support (20+ languages)",
+    "Integrated AI assistant with 30+ tool actions (analyze_code, apply_code, refactor_code, etc.)",
+    "WebContainer-powered in-browser terminal (Node.js/shell without a server)",
+    "BYOK model routing for OpenAI, Anthropic, Gemini, Perplexity, DeepSeek, xAI, Cohere, OpenRouter",
+    "Arduino sketch editing, compilation, and breadboard simulation",
+    "3D/CAD editor with text-to-3D AI generation",
+    "Scratch visual programming environment",
+    "Collaborative project sharing and subdomain publishing",
+    "Git integration (commit, branch, import from GitHub/GitLab)",
+    "Supabase auth, database, and Edge Functions backend",
+    "Workflow automation with reusable workflow definitions",
+    "AI-generated images and music"
+  ],
+  "publicApiSurface": [
+    "POST /functions/v1/ai-chat — AI chat with tool/function routing",
+    "POST /functions/v1/execute-code — Code/shell execution via Wandbox or container runner",
+    "POST /functions/v1/generate-image — AI image generation",
+    "POST /functions/v1/generate-music — AI music/audio generation",
+    "POST /functions/v1/generate-3d — Text-to-3D model generation",
+    "POST /functions/v1/compile-arduino — Arduino sketch compilation",
+    "POST /functions/v1/validate-api-key — BYOK provider key validation",
+    "POST /functions/v1/github-proxy — Authenticated GitHub API proxy",
+    "POST /sessions — Container runner: create persistent shell session",
+    "POST /execute — Container runner: execute command in session",
+    "analyze_code AI tool action",
+    "suggest_fix AI tool action",
+    "apply_code AI tool action",
+    "search_codebase AI tool action",
+    "run_code AI tool action",
+    "explain_error AI tool action",
+    "generate_tests AI tool action",
+    "refactor_code AI tool action",
+    "create_workflow AI tool action",
+    "run_workflow AI tool action",
+    "install_package AI tool action",
+    "generate_image AI tool action",
+    "generate_music AI tool action",
+    "git_commit / git_init / git_create_branch / git_import AI tool actions"
+  ]
+}
